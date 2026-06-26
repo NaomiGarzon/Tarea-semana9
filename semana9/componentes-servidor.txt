@@ -1,0 +1,19 @@
+Sistema operativo
+Es el programa encargado de controlar el funcionamiento del computador y gestionar sus recursos.
+También permite que las aplicaciones se ejecuten de forma correcta y accedan al hardware.
+
+Node.js
+Es una herramienta que permite ejecutar código JavaScript sin necesidad de un navegador.
+Se utiliza para desarrollar servidores y aplicaciones que funcionan en el lado del servidor.
+
+Aplicación server.js
+Es el archivo principal donde se escribe el código que controla el comportamiento del servidor.
+En él se configuran las rutas y las respuestas que recibirán los usuarios.
+
+Puerto
+Es un canal de comunicación que permite el intercambio de datos entre el servidor y los clientes.
+Cada aplicación utiliza un número de puerto específico para recibir conexiones.
+
+Logs
+Son archivos o registros donde se guarda la información sobre lo que ocurre en la aplicación.
+Sirven para revisar la actividad del servidor, encontrar errores y facilitar el mantenimiento.
